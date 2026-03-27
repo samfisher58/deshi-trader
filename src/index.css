@@ -1,0 +1,31 @@
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  min-height: max(884px, 100dvh);
+}
+
+.font-space-grotesk { font-family: 'Space Grotesk', sans-serif; }
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.glass-card {
+  background: rgba(38, 38, 38, 0.6);
+  backdrop-filter: blur(20px);
+}
+
+.cyan-glow { box-shadow: 0 0 40px rgba(0, 255, 255, 0.15); }
+.text-glow { text-shadow: 0 0 10px rgba(193, 255, 254, 0.5); }
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  animation: marquee 30s linear infinite;
+  width: 200%;
+}
